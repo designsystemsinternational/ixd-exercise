@@ -1,4 +1,4 @@
-#ixD Exercise Mechanic
+# ixD Exercise Mechanic
 
 This is a simple template for exploring a loading animation for an imaginary ixD app.
 

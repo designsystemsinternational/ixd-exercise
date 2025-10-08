@@ -1,0 +1,18 @@
+{
+  "name": "sva-ixd-loader",
+  "version": "0.0.0",
+  "scripts": {
+    "dev": "mechanic dev",
+    "build": "mechanic build",
+    "serve": "mechanic serve",
+    "new": "mechanic new function"
+  },
+  "devDependencies": {
+    "@mechanic-design/core": "^2.0.0-beta.12",
+    "@mechanic-design/cli": "^2.0.0-beta.12"
+  },
+  "dependencies": {
+    "@mechanic-design/engine-svg": "^2.0.0-beta.12",
+    "@svgdotjs/svg.js": "^3.1.2"
+  }
+}

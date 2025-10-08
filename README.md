@@ -1,10 +1,8 @@
-# Mechanic project
+#ixD Exercise Mechanic
 
-If you haven't already, move your working directory to this project to run Mechanic commands:
+This is a simple template for exploring a loading animation for an imaginary ixD app.
 
-```
-cd path/to/project
-```
+There's two templates. one with the logo in SVG and one with the logo as a variable font. Feel free to use either one to start your exploration.
 
 ## Running design functions
 

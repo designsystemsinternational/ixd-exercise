@@ -8,11 +8,10 @@
     "new": "mechanic new function"
   },
   "devDependencies": {
-    "@mechanic-design/core": "^2.0.0-beta.12",
-    "@mechanic-design/cli": "^2.0.0-beta.12"
+    "@mechanic-design/cli": "^2.0.0-beta.12",
+    "@mechanic-design/core": "^2.0.0-beta.12"
   },
   "dependencies": {
-    "@mechanic-design/engine-svg": "^2.0.0-beta.12",
-    "@svgdotjs/svg.js": "^3.1.2"
+    "@mechanic-design/engine-react": "^2.0.0-beta.12"
   }
 }
